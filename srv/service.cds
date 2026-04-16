@@ -22,10 +22,4 @@ service OrderService {
             when totalAmount < 5000 then 'Medium'
             else 'High'
         end as status : String
-    };
-
-    entity Customers  as projection on db.Customers;
-    entity Products   as projection on db.Products;
-    entity OrderItems as projection on db.OrderItems;
-
-}
+    };97FB-DB31
