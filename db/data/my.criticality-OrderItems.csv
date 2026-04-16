@@ -1,0 +1,7 @@
+ID,parent_ID,product_ID,quantity,price
+I1,O1,P5,1,800
+I2,O2,P3,2,4000
+I3,O3,P2,1,20000
+I4,O4,P1,1,60000
+I5,O5,P1,1,60000
+I6,O5,P4,2,3000
